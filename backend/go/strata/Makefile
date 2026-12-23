@@ -39,8 +39,8 @@ GOCMD=go
 # strata-inkling (file strata-inkling-...), with the pins STRATA_INKLING_TAG_<pkg>,
 # STRATA_INKLING_VERSION_<pkg> and STRATA_INKLING_SHA256_<pkg>.
 # ---------------------------------------------------------------------------
-STRATA_VERSION?=v0.2.37
-STRATA_COMMIT?=7c98495a367b22cd968bb46f0a474058dbaf377b
+STRATA_VERSION?=v0.2.38
+STRATA_COMMIT?=91eb3c22e7e3986030e2304a5d6c77d7672c3494
 
 # Qwen engine
 STRATA_ENGINE_TAG_linux_x86_64_cuda_cuda12?=v0.2.34
@@ -67,9 +67,9 @@ STRATA_ENGINE_SHA256_linux_x86_64_hip_halo?=98d3eb531a985e6067795b659d7aa0c269d5
 STRATA_ENGINE_TAG_linux_x86_64_sycl?=v0.2.34
 STRATA_ENGINE_VERSION_linux_x86_64_sycl?=0.1.84
 STRATA_ENGINE_SHA256_linux_x86_64_sycl?=ccb217c53d7a9ce7961321833891ef2531dd9176c682b179477434f487f506d2
-STRATA_ENGINE_TAG_macos_arm64_metal?=v0.2.37
-STRATA_ENGINE_VERSION_macos_arm64_metal?=0.1.89
-STRATA_ENGINE_SHA256_macos_arm64_metal?=029aa62e5814db22ce09a678c9bc40fc7aff910b89c52ae61f648ba6cbe8cd82
+STRATA_ENGINE_TAG_macos_arm64_metal?=v0.2.38
+STRATA_ENGINE_VERSION_macos_arm64_metal?=0.1.90
+STRATA_ENGINE_SHA256_macos_arm64_metal?=761197882fe5d2c3a06b77bd16186fb07e6350669380e91923483b13a6898d4a
 
 # Hy4-Flash engine (strata-hy4, a separate program; same packages per target)
 STRATA_HY4_TAG_linux_x86_64_cuda_cuda12?=v0.2.33
